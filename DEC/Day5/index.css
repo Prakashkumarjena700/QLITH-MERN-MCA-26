@@ -1,0 +1,61 @@
+/* @import url("./style.css"); */
+
+/* div{
+    background-color: orchid;
+    height: 100px;
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#container {
+  border: 1px solid red;
+  height: 500px;
+  background-image: url("./image.png");
+  background-repeat: no-repeat;
+  background-position: top;
+  /* background-position: bottom;
+    background-position: left;
+    background-position: right;
+    background-position: center; */
+}
+
+.container {
+  border: 1px solid red;
+  height: 500px;
+  background-color: red;
+  background: linear-gradient(to bottom, #0122ef, #007fc3, #00df98);
+}
+
+.container1 {
+  border: 1px solid red;
+  height: 500px;
+  background-color: blue;
+  background: radial-gradient(
+    #ff6e68,
+    #ff9849,
+    #f68842,
+    #de4836,
+    #c91331,
+    #b8124c,
+    #9a1a75,
+    #6028cf
+  );
+}
+
+.container2 {
+  border: 1px solid red;
+  height: 500px;
+  background-color: blue;
+  background: linear-gradient(148deg, #fff, #92ee92, #02068b);
+}
+
+.container3 {
+  border: 1px solid red;
+  height: 500px;
+  background-color: blue;
+  background: conic-gradient(#fe0000, #fff301, #229100, #0200f9, #e87beb);
+}
+

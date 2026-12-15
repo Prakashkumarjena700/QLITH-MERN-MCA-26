@@ -1,0 +1,105 @@
+/* div {
+  border: 1px solid red;
+  background-color: aqua;
+  height: 100px;
+}
+
+span {
+  border: 1px solid blue;
+  background-color: red;
+} */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* .containe-class {
+  border: 1px solid orange;
+  background-color: black;
+  color: white;
+}
+
+#id-containet{
+    background-color: yellow;
+    border: 1px solid black;
+} */
+
+/* h1, h3, .css-class{
+    border: 1px solid red;
+    background-color: aqua;
+} */
+
+.container {
+  /* border: 1px solid red; */
+}
+
+.container p {
+  /* background-color: yellow; */
+}
+
+.container > p {
+  /* background-color: magenta; */
+}
+
+.container > p ~ h1 {
+  /* background-color: green; */
+}
+
+.container > p + h1 {
+  /* background-color: aquamarine; */
+}
+
+button:hover {
+  background-color: red;
+  border: 5px solid yellow;
+}
+
+.container {
+  /* border: 1px solid red; */
+}
+
+.container p:first-child {
+  /* background-color: yellow; */
+}
+
+.container p:last-child {
+  /* background-color: green; */
+}
+
+.container p:nth-child(4) {
+  /* background-color: purple; */
+}
+
+.container p:nth-child(odd) {
+  /* background-color: mediumaquamarine; */
+}
+
+.container p:nth-child(even) {
+  /* background-color: orange; */
+}
+
+#id-selector {
+  border: 1px solid red;
+}
+
+#id-selector p::before {
+  /* content: "This content from css ";
+  background-color: rgb(189, 253, 164); */
+}
+
+#id-selector p::after {
+  /* content: "This content from css in after ";
+  background-color: rgb(189, 253, 164); */
+}
+
+#id-selector p::first-line{
+    background-color: rgb(189, 253, 164); 
+}
+
+#id-selector p::first-letter{
+    font-size: 100px; 
+}
+
+#id-selector input::placeholder{
+   background-color: blue; 
+}
